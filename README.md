@@ -1,0 +1,1 @@
+This is 99% vibe coded with a free version of chatgpt, so use with caution. But it really is just a python tkinter GUI to easily execute basic opencv and FFmpeg commands so surely it isn't that dangerous. I hope. 
